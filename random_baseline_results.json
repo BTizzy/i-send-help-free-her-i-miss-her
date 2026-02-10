@@ -1,0 +1,125 @@
+{
+  "real": {
+    "perfect": 959,
+    "longest": 23,
+    "positions": 959
+  },
+  "random_mean": {
+    "perfect": 980.2,
+    "longest": 21.4,
+    "positions": 980.2
+  },
+  "random_std": {
+    "perfect": 28.2,
+    "longest": 1.7,
+    "positions": 28.2
+  },
+  "z_scores": {
+    "perfect": -0.75,
+    "longest": 0.91,
+    "positions": -0.75
+  },
+  "n_random": 20,
+  "random_raw": [
+    {
+      "perfect": 1030,
+      "longest": 22,
+      "positions": 1030
+    },
+    {
+      "perfect": 1016,
+      "longest": 23,
+      "positions": 1016
+    },
+    {
+      "perfect": 1013,
+      "longest": 24,
+      "positions": 1013
+    },
+    {
+      "perfect": 983,
+      "longest": 23,
+      "positions": 983
+    },
+    {
+      "perfect": 995,
+      "longest": 23,
+      "positions": 995
+    },
+    {
+      "perfect": 943,
+      "longest": 20,
+      "positions": 943
+    },
+    {
+      "perfect": 960,
+      "longest": 20,
+      "positions": 960
+    },
+    {
+      "perfect": 1010,
+      "longest": 20,
+      "positions": 1010
+    },
+    {
+      "perfect": 965,
+      "longest": 23,
+      "positions": 965
+    },
+    {
+      "perfect": 984,
+      "longest": 21,
+      "positions": 984
+    },
+    {
+      "perfect": 984,
+      "longest": 24,
+      "positions": 984
+    },
+    {
+      "perfect": 953,
+      "longest": 20,
+      "positions": 953
+    },
+    {
+      "perfect": 947,
+      "longest": 20,
+      "positions": 947
+    },
+    {
+      "perfect": 964,
+      "longest": 21,
+      "positions": 964
+    },
+    {
+      "perfect": 963,
+      "longest": 20,
+      "positions": 963
+    },
+    {
+      "perfect": 960,
+      "longest": 19,
+      "positions": 960
+    },
+    {
+      "perfect": 975,
+      "longest": 19,
+      "positions": 975
+    },
+    {
+      "perfect": 937,
+      "longest": 22,
+      "positions": 937
+    },
+    {
+      "perfect": 995,
+      "longest": 21,
+      "positions": 995
+    },
+    {
+      "perfect": 1027,
+      "longest": 24,
+      "positions": 1027
+    }
+  ]
+}
