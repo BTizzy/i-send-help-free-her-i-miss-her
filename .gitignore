@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Large binary files
+post.mp4
+shape_predictor_68_face_landmarks.dat
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Blink frame images
+blink_frames/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/

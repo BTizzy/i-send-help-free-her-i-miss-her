@@ -1,0 +1,2 @@
+merge=0.3 dot=0.2 letter_gap=1.0 word_gap=0.8
+I E E E A R H H E A C T E H N E M T E H N E E E E E A J N M T E E T C T J F E S E E
